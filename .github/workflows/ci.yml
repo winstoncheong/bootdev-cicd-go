@@ -16,7 +16,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: "1.23.0"
+          go-version: "1.27.1"
 
       - name: Run tests
         run: go test --cover ./...
@@ -30,7 +30,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: "1.23.0"
+          go-version: "1.27.1"
       - name: Check style
         run: test -z $(go fmt ./...)
       - name: Install staticcheck
