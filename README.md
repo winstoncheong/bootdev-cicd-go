@@ -22,6 +22,9 @@ SQLite-schema storage on Turso (libSQL) via goose migrations.
 
 ## Documentation
 
+- **[Course summary](docs/course-summary.md)** — chapter-by-chapter outline
+  of all 38 Boot.dev lessons (what each teaches and what it builds), mapped
+  to the artefacts in this repo.
 - **[Launch from scratch](docs/from-scratch.md)** — every command, in order:
   GCP project/APIs, Turso DB + migrations, Artifact Registry + Cloud Build
   permissions, deployer service account + Workload Identity Federation,
