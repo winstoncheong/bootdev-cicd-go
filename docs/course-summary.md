@@ -324,7 +324,7 @@ Cloud Run via Secret Manager.
 
 ## Where each chapter lands in this repo
 
-| Chapter(s) | Artefact in this repo |
+| Chapter(s) | Artifact in this repo |
 |---|---|
 | 1–2 | `.github/workflows/ci.yml` (`tests` job), `internal/auth/*_test.go`, README CI badge |
 | 3–5 | `ci.yml` (`style` job: `gofmt` check + `staticcheck`; `gosec` in `tests` job) |
