@@ -3,6 +3,9 @@ name: cd
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
 
 jobs:
   deploy:
